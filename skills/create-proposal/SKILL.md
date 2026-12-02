@@ -16,10 +16,8 @@ The template supplies the document: order, headings, tables, labels, boilerplate
 
 ## Locate the files
 
-1. Use the template and example paths the user gave.
-2. Otherwise use the pair in this skill directory (the folder that contains this `SKILL.md`):
-   - Template: `[COO 2627] BOTB EVENT PROPOSAL.docx`
-   - Example: `[COO] PROPOSAL - BOTB.pdf`
+1. Use the template and example paths the user gave (attached files or paths in the message).
+2. Otherwise search the current project folder for a `.docx` proposal template and, if present, an example proposal. If no template turns up, ask the user for it — the template is required, and nothing is bundled with this skill.
 3. If the user gives only a template and no example, proceed with the template alone. In that case, take every section, question, and output-name pattern from the template, skip the example extraction, and set the output name from the short name the user gives (e.g. `PROPOSAL - <SHORT>.docx`).
 
 The template must be a `.docx`. The example, when given, may be a `.docx` or a `.pdf`.
